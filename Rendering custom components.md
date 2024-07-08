@@ -8,7 +8,7 @@ By default, a table view (`src/app/components/node/node-render-components/node-t
 Some nodes, however, might benefit from creating a **custom render component** based on their type.
 
 ### Example
-As an example, for a node with the `sdo:Photograph` type, you might want to showcase the photograph image in a certain way that does not fit the basic table structure.
+As an example, for a node with the `sdo:Photograph` type, you might want to showcase the photograph image in a way that does not fit the basic table structure. Alternatively, you might want to execute custom SPARQL queries for some nodes based on their type, and render the results in a certain manner.
 
 To do this:
 1. Add an entry to the `renderComponents/[RenderMode.ByType]` field in `src/app/config/settings.ts`:
