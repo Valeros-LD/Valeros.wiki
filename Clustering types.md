@@ -13,7 +13,7 @@ clustering: {
     },  
 }
 ```
-![[Pasted image 20240708155400.png]]
+![[Pasted image 20240708160131.png]]
 
 > [!WARNING]  
 > A clustered type can refer to multiple IRIs, which means that hyperlinking functionality is automatically removed for clustered types.
