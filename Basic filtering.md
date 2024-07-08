@@ -5,36 +5,32 @@ Each **filter option** (e.g., "license") can filter node results on pre-defined 
 
 ### Adding/removing filter options
 Add/remove filter options in `src/app/config/settings.ts` (under `filtering/filterOptions`):
-```json
-{
-	...
-	filtering: {  
-	  showFilterPanel: true,  
-	  minNumOfValuesForFilterOptionToAppear: 1,  
-	  filterOptions: {  
-	    type: {  
-	      label: 'Soort',  
-	      fieldIds: typePredicates,  
-	      values: [],  
-	      hideValueIds: [...hideFilterOptionValueIds],  
-	    },  
-	    parents: {  
-	      label: 'Is onderdeel van',  
-	      fieldIds: [  
-	        ...parentPredicates,  
-	        'https://hetutrechtsarchief.nl/def/isDescendentOf',  
-	      ],  
-	      values: [],  
-	      hideValueIds: [...hideFilterOptionValueIds],  
-	    },  
-	    license: {  
-	      label: 'Licentie',  
-	      fieldIds: ['https://schema.org/license'],  
-	      values: [],  
-	    },  
-	  },  
-	},
-	...
+```javascript
+filtering: {  
+  showFilterPanel: true,  
+  minNumOfValuesForFilterOptionToAppear: 1,  
+  filterOptions: {  
+	type: {  
+	  label: 'Soort',  
+	  fieldIds: typePredicates,  
+	  values: [],  
+	  hideValueIds: [...hideFilterOptionValueIds],  
+	},  
+	parents: {  
+	  label: 'Is onderdeel van',  
+	  fieldIds: [  
+		...parentPredicates,  
+		'https://hetutrechtsarchief.nl/def/isDescendentOf',  
+	  ],  
+	  values: [],  
+	  hideValueIds: [...hideFilterOptionValueIds],  
+	},  
+	license: {  
+	  label: 'Licentie',  
+	  fieldIds: ['https://schema.org/license'],  
+	  values: [],  
+	},  
+  },  
 }
 ```
 
