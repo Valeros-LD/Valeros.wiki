@@ -1,9 +1,9 @@
-### Terminology
+## Terminology
 Each **filter option** (e.g., "license") can filter node results on pre-defined **fields** (e.g., "sdo:license"), looking at corresponding node **values** (e.g., "public domain").
 
 ![[Pasted image 20240708152111.png]]
 
-### Adding/removing filter options
+## Adding/removing filter options
 Add/remove filter options in `src/app/config/settings.ts` (under `filtering/filterOptions`):
 ```javascript
 filtering: {  
@@ -35,7 +35,7 @@ filtering: {
 ```
 
 Note that the `values` field is retrieved automatically, and can remain empty in the settings file.
-### Filter field IDs
+## Filter field IDs
 The `fieldIds` value is used to consider multiple predicates for a single filter. 
 
 As an example: the "Type" filter might refer to both the 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type' and 'http://www.wikidata.org/entity/P31' node fields.
