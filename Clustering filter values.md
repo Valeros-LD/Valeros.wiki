@@ -1,4 +1,4 @@
-Sometimes, you might want to **cluster** filter option values.
+Sometimes, you might want to **cluster** filter values.
 
 These clusters can be set in the `clustering/filterOptionValues` field in the Settings file (`src/app/config/settings.ts`).
 
