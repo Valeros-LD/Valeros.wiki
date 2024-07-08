@@ -12,9 +12,7 @@ filtering: {
   filterOptions: {  
     type: {  
       label: 'Soort',  
-      fieldIds: ['http://www.w3.org/1999/02/22-rdf-syntax-ns#type',
-			     'https://www.ica.org/standards/RiC/ontology#hasRecordSetType',
-				 'https://schema.org/additionalType'] 
+      fieldIds: ['http://www.w3.org/1999/02/22-rdf-syntax-ns#type', 'https://www.ica.org/standards/RiC/ontology#hasRecordSetType', 'https://schema.org/additionalType'] 
     },
 },
 ...
@@ -22,9 +20,7 @@ clustering: {
   filterOptionValues: {  
     people: {  
       label: 'Personen',  
-      valueIds: ['https://schema.org/Person',
-			     'https://data.cbg.nl/pico#PersonObservation',
-			     'http://xmlns.com/foaf/0.1/Agent']
+      valueIds: ['https://schema.org/Person', 'https://data.cbg.nl/pico#PersonObservation', 'http://xmlns.com/foaf/0.1/Agent']
     }
   }
 }
