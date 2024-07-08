@@ -1,4 +1,4 @@
-If you notice that multiple filter values seem to refer to the same (or a similar) thing, you might want to **cluster** filter values.
+If you notice that multiple filter values seem to refer to the same (or a similar) thing, you might want to **cluster filter values**.
 
 These clusters can be set in the `clustering/filterOptionValues` field in the Settings file (`src/app/config/settings.ts`).
 

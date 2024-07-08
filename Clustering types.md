@@ -1,4 +1,4 @@
-If you notice that multiple type IRIs refer to the same (or a similar) thing, you might want to **cluster** types.
+If you notice that multiple type IRIs refer to the same (or a similar) thing, you might want to **cluster types**.
 ## Example
 In the Records in Contexts-Ontology (RiC-O), it might not add much to the user experience to show the `rico:RecordSet` and `ric-rst:File` as separate types. To show both as a single, clustered type, add an entry to the `clustering/types` field in `src/app/config/settings.ts`:
 ```javascript
