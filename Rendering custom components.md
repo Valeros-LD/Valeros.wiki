@@ -13,7 +13,7 @@ As an example, for a node with the `sdo:Photograph` type, you might want to show
 > [!TIP]  
 > For a basic example of how to implement a custom render component that does a SPARQL request and renders the results as a simple list, see `src/app/components/node/node-render-components/type-render-components/hua-rubriek`.
 
-To do this:
+To create a custom render component based on a node's type:
 1. Add an entry to the `renderComponents/[RenderMode.ByType]` field in `src/app/config/settings.ts`:
 ```javascript
 renderComponents: {  
