@@ -1,1 +1,1 @@
-This project is actively being developed. If you have any questions, thoughts or feedback, please reach out to [Simon Dirks](https://simondirks.com/) (mail@simondirks.com).
+This project is actively being developed. If you have any questions, thoughts or feedback, please reach out to Simon Dirks (mail@simondirks.com).
