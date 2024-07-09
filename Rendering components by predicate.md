@@ -32,6 +32,8 @@ If you want to render certain objects as types, e.g., for the `rdf:type` predica
 Type IDs are passed from `src/app/components/node/node-render-components/node-table-view/node-table/node-table-cell` to the `src/app/components/node/node-types` component.
 ### Hop link
 Sometimes, the information you want to show to the user is not directly available on the root node, but instead one (or more) hops deeper.
+
+To prevent the need for creating custom render components for all these cases, we include a "**hop link**" (`src/app/components/node/node-render-components/predicate-render-components/hop-components/hop-link`) component out-of-the-box.
 #### Example
 ![[Pasted image 20240709100114.png|500]]
 
@@ -59,7 +61,44 @@ hopLinkSettings: {
 ```
 
 ### Hop image
-TODO
+![[Pasted image 20240709102641.png|500]]
+In a similar way to the [Hop Link](#hop-link) section above, at times image information is only available one or more hops away from the root node.
+#### Example
+As an example, in MDTO, the `mdto:heeftRepresentatie` predicate typically refers to a `mdto:Object` node, then to an `mdto:IdentificatieGegevens`, then to an `mdto:IdentificatieKenmerk` node, which contains the file URL in the `http://www.nationaalarchief.nl/mdto#URLBestand` field.
+
+To render this as an image, add a `hop-image` entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
+```js
+'http://www.nationaalarchief.nl/mdto#heeftRepresentatie': {  
+  componentId: 'hop-image',  
+  hopLinkSettings: {  
+    preds: [  
+      'http://www.nationaalarchief.nl/mdto#identificatie',  
+      'http://www.nationaalarchief.nl/mdto#identificatieKenmerk',  
+      'http://www.nationaalarchief.nl/mdto#URLBestand',  
+    ],  
+  },  
+},
+```
+
+For `hop-image` components, unlike `hop-link` components, the hops are **visually not shown to the user**.
+#### Showing the original link in addition the image
+If you want **visually show the original node link** next to the image, simply add a `showOriginalLink: true` parameter to the `hopLinkSettings`.
+
+'original' in this case refers to the *first* node referred to from the root node (in the example above the object of the `mdto:heeftRepresentatie` predicate).
+
+```js
+hopLinkSettings: {  
+  preds: [  
+    'http://www.nationaalarchief.nl/mdto#identificatie',  
+    'http://www.nationaalarchief.nl/mdto#identificatieKenmerk',  
+    'http://www.nationaalarchief.nl/mdto#URLBestand',  
+  ],
+  showOriginalLink: true
+},
+```
+
+![[Pasted image 20240709102602.png]]
+
 
 ### Custom component example
 TODO
