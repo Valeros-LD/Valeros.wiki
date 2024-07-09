@@ -1,4 +1,4 @@
-Sometimes, the information you want to show to the user is **not directly available on the root node, but instead one (or more) hops deeper.**
+Sometimes, the information you want to show to the user is **not directly available on the root node, but instead one (or more) hops away.**
 
 To prevent the need for creating custom render components for all these cases, we include a "**hop link**" (`src/app/components/node/node-render-components/predicate-render-components/hop-components/hop-link`) component out-of-the-box.
 ### Example
