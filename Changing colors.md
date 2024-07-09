@@ -2,7 +2,7 @@ This project uses **[Tailwind CSS](https://tailwindcss.com/)** with **[daisyUI](
 
 By default, it uses a tweaked version of daisyUI's **"light" theme**.
 
-## To change colors
+## To change viewer colors
 > [!TIP]  
 > To learn more about **daisyUI's theme configuration options**, check their [themes documentation](https://daisyui.com/docs/themes/) and [theme generator](https://daisyui.com/theme-generator/).
 
