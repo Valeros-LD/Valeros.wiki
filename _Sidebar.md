@@ -6,9 +6,9 @@
 
 ### Render components
 - [Rendering components by type](rendering-components-by-type)
-- Pre-defined [predicate render components](rendering-components-by-predicate)
+- [Custom predicate render components](rendering-custom-components-for-a-predicate)
+- Pre-defined predicate render components
 	- [Images](rendering-images-for-a-predicate)
 	- [Types](rendering-types-for-a-predicate)
 	- [Hop links](rendering-"hop-links"-for-a-predicate)
 	- [Hop images](rendering-"hop-images"-for-a-predicate)
-- Custom [predicate render components](rendering-components-by-predicate)

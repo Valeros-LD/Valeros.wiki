@@ -1,3 +1,4 @@
+![[_Files/Pasted image 20240708163650.png|500]]
 By default, a **table view** (`src/app/components/node/node-render-components/node-table-view`) is rendered for each node in the search results.
 
 Some nodes, however, might benefit from creating a **custom render component** based on their type.
