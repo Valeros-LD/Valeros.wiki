@@ -1,9 +1,9 @@
 ### Basic configuration
 - [Adding or removing endpoints](adding-or-removing-endpoints)
+- [Showing or hiding predicates](showing-or-hiding-predicates)
 - [Basic filtering](basic-filtering)
 	- [Clustering filter values](clustering-filter-values)
 - [Clustering types](clustering-types)
-- [Showing or hiding predicates](showing-or-hiding-predicates)
 
 ### Render components
 - [Rendering components by type](rendering-components-by-type)
@@ -13,3 +13,4 @@
 	- [Types](rendering-types-for-a-predicate)
 	- [Hop links](rendering-"hop-links"-for-a-predicate)
 	- [Hop images](rendering-"hop-images"-for-a-predicate)
+
