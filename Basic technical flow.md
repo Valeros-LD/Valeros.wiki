@@ -9,15 +9,17 @@
 	- Note that the endpoints data is configured in the `src/config/settings.ts` file, and retrieved through the **endpoint service** (`src/app/services/endpoint.service.ts`).
 ```js
 {
-	"query": {
-		"bool": {
-			"must": [{
-				"simple_query_string": {
-					"query": "Margaretha"
-				}
-			}]
-		}
-	}
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "simple_query_string": {
+            "query": "Margaretha"
+          }
+        }
+      ]
+    }
+  }
 }
 ```
 6. Based on the retrieved elastic results, the **search service** `results` variable is updated in the `_updateResultsFromSearchResponses` function.
