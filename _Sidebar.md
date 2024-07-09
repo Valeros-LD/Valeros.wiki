@@ -1,5 +1,6 @@
 ### Architecture
 - [Basic component structure](basic-component-structure)
+- [Technical flow](technical-flow)
 
 ### Updating content
 - [Editing the colofon page](editing-the-colofon-page)
