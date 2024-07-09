@@ -7,7 +7,7 @@ Some useful render components are included out-of-the-box.
 ## Images
 ![[Pasted image 20240709094406.png|400]]
 
-If you want to **render certain objects as images**, e.g., for the foaf:depiction predicate, you can add a `node-images` entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
+If you want to **render certain objects as images**, e.g., for the **foaf:depiction** predicate, you can add a `node-images` entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
 ```javascript
 [RenderMode.ByPredicate]: {  
   'http://xmlns.com/foaf/0.1/depiction': {  
@@ -20,7 +20,7 @@ Unique image URLs are passed from `src/app/components/node/node-render-component
 ## Types
 ![[Pasted image 20240709095119.png|400]]
 
-If you want to **render certain objects as types**, e.g., for the rdf:type predicate, you can add a `node-type` entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
+If you want to **render certain objects as types**, e.g., for the **rdf:type** predicate, you can add a `node-type` entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
 ```javascript
 [RenderMode.ByPredicate]: {  
 	'http://www.w3.org/1999/02/22-rdf-syntax-ns#type': {  
@@ -37,7 +37,7 @@ To prevent the need for creating custom render components for all these cases, w
 ### Example
 ![[Pasted image 20240709100114.png|500]]
 
-As an example, in MDTO, the mdto:betrokkene predicate refers to a `BetrokkeneGegevens` node, which refers to an mdto:Actor node that contains the actor's name.
+As an example, in MDTO, the **mdto:betrokkene** predicate refers to a `BetrokkeneGegevens` node, which refers to an mdto:Actor node that contains the actor's name.
 
 To render the Actor's name instead of the `mdto:BetrokkeneGegevens` GUID, add a **`hop-link`** entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
 ```javascript
@@ -64,7 +64,7 @@ hopLinkSettings: {
 ![[Pasted image 20240709102641.png|500]]
 In a similar way to the [Hop Link](#hop-link) section above, at times **image information is only available one or more hops away from the root node.**
 ### Example
-As an example, in MDTO, the `mdto:heeftRepresentatie` predicate typically refers to a `mdto:Object` node, then to an `mdto:IdentificatieGegevens`, then to an `mdto:IdentificatieKenmerk` node, which contains the file URL in the `http://www.nationaalarchief.nl/mdto#URLBestand` field.
+As an example, in MDTO, the **mdto:heeftRepresentatie** predicate typically refers to a mdto:Object node, then to an mdto:IdentificatieGegevens, then to an mdto:IdentificatieKenmerk node, which contains the file URL in the mdto:URLBestand field.
 
 To render this as an image, add a **`hop-image`** entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
 ```js
