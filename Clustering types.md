@@ -17,4 +17,4 @@ clustering: {
     },  
 }
 ```
-![[Pasted image 20240708160131.png]]
+![[_Files/Pasted image 20240708160131.png]]

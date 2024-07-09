@@ -5,7 +5,7 @@ These clusters can be set in the `clustering/filterOptionValues` field in the Se
 ## Example
 As an example, in the `src/app/config/settings.ts` file below, the "*Personen*" entry checks for each of the node's *Type* fields (rdf:type, rico:hasRecordSetType, sdo:additionalType, ...) if it refers to any of the clustered *values* (sdo:Person, pico:PersonObservation, foaf:Agent, ...).
 
-![[Pasted image 20240708153606.png]]
+![[_Files/Pasted image 20240708153606.png]]
 
 ```javascript
 filtering: {  
