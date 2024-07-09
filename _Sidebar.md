@@ -4,7 +4,7 @@
 
 ### Theme configuration
 - [Updating the font](updating-the-font)
-- Changing colors
+- [Changing colors](changing-colors)
 - Other theme changes
 
 ### Basic viewer configuration
