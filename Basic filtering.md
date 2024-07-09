@@ -5,7 +5,7 @@ Each **filter option** (e.g., "license") can filter node results based on pre-de
 
 ## Adding/removing filter options
 
-> [!INFO]  
+> [!NOTE]  
 > Note that the `values` field is retrieved automatically, and can remain empty in the settings file.
 
 Add/remove filter options in `src/app/config/settings.ts` (under `filtering/filterOptions`):
