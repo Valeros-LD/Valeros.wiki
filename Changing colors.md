@@ -18,9 +18,6 @@ daisyui: {
         neutral: "#393939",  
         accent: "#ffa0a3", // Used for highlighting search results  
         background: "#FBEBE4",  
-        "--rounded-box": "0rem",  
-        "--rounded-btn": "0rem",  
-        "--rounded-badge": "0rem",  
       },  
     },  
   ],  
