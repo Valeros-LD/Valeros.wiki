@@ -1,5 +1,3 @@
-Below a description of the basic technical flow of the application.
-
 ## Searching
 1. The user enters a search query in the **search input component** (`src/app/components/search-input`).
 [[_Files/Pasted image 20240709161148.png]]
