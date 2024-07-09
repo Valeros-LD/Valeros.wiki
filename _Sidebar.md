@@ -1,6 +1,6 @@
 ### Updating content
-- [Editing colofon page](editing-colofon-page)
-- [Editing home page introduction](editing-home-page-introduction)
+- [Editing the colofon page](editing-the-colofon-page)
+- [Editing the home page introduction](editing-the-home-page-introduction)
 
 ### Basic configuration
 - [Adding or removing endpoints](adding-or-removing-endpoints)
