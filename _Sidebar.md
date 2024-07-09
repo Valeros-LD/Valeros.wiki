@@ -1,13 +1,13 @@
+### Updating content
+- [Editing colofon page](editing-colofon-page)
+- [Editing home page introduction](editing-home-page-introduction)
+
 ### Basic configuration
 - [Adding or removing endpoints](adding-or-removing-endpoints)
 - [Showing or hiding predicates](showing-or-hiding-predicates)
 - [Basic filtering](basic-filtering)
 	- [Clustering filter values](clustering-filter-values)
 - [Clustering types](clustering-types)
-
-### Updating content
-- [Editing colofon page](editing-colofon-page)
-- [Editing home page introduction](editing-home-page-introduction)
 
 ### Render components
 - [Rendering components by type](rendering-components-by-type)
