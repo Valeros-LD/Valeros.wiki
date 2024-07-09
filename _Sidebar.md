@@ -1,2 +1,2 @@
 - Pre-defined predicate render components
-	- [Images](./Images)
+	- [Images](Pre-defined_predicate_render_components/Images)
