@@ -6,7 +6,7 @@ To prevent the need for creating custom render components for all these cases, w
 
 As an example, in [MDTO](https://www.nationaalarchief.nl/archiveren/mdto), the **mdto:betrokkene** predicate typically refers to a mdto:BetrokkeneGegevens node, which then refers to an mdto:Actor node that contains the actor's name.
 
-To render the Actor's name instead of the mdto:BetrokkeneGegevens GUID, add a **`hop-link`** entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
+To render the Actor's name instead of the mdto:BetrokkeneGegevens GUID, add a `hop-link` entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
 ```javascript
 'http://www.nationaalarchief.nl/mdto#betrokkene': {  
   componentId: 'hop-link',  
