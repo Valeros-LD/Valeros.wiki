@@ -4,6 +4,9 @@ Each **filter option** (e.g., "license") can filter node results based on pre-de
 ![[Pasted image 20240708152111.png]]
 
 ## Adding/removing filter options
+> [!INFO]  
+> Note that the `values` field is retrieved automatically, and can remain empty in the settings file.
+
 Add/remove filter options in `src/app/config/settings.ts` (under `filtering/filterOptions`):
 ```javascript
 filtering: {  
@@ -34,7 +37,6 @@ filtering: {
 }
 ```
 
-Note that the `values` field is retrieved automatically, and can remain empty in the settings file.
 ## Filter field IDs
 The `fieldIds` value is used to consider multiple predicates for a single filter. 
 
