@@ -14,10 +14,6 @@
 	- [Clustering filter values](clustering-filter-values)
 - [Clustering types](clustering-types)
 
-### Technical architecture
-- [Basic component structure](basic-component-structure)
-- [Basic technical flow](basic-technical-flow)
-
 ### Render components
 - [Rendering components by type](rendering-components-by-type)
 - [Rendering components by predicate](rendering-custom-components-for-a-predicate)
@@ -26,3 +22,7 @@
 	- [Types](rendering-types-for-a-predicate)
 	- ["Hop links"](rendering-"hop-links"-for-a-predicate)
 	- ["Hop images"](rendering-"hop-images"-for-a-predicate)
+
+### Technical architecture
+- [Basic component structure](basic-component-structure)
+- [Basic technical flow](basic-technical-flow)
