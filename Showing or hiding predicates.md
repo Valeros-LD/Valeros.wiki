@@ -7,7 +7,7 @@ This predicate visibility can be easily configured in `src/app/config/settings.t
 ## Always show predicates, or show under "details" tab
 ![[_Files/Pasted image 20240709120415.png]]
 
-> [!IMPORTANT]  
+> [!NOTE]  
 > Support for setting **predicate visibility for different view modes** (e.g., List or Grid mode) is built-in, but at the time of writing only the List view mode is used.
 
 In the `predicateVisibility` field of the `src/app/config/settings.ts` file, you can configure for specific predicates whether you want to always show them, show them in the "details" tab, or hide them:
