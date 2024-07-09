@@ -43,7 +43,7 @@ predicateVisibility: {
 ```
 
 ## Hiding predicates
-Sometimes, you might want to hide a predicate in the entire viewer. As an example, in MDTO, the **mdto:checksum** might not be interesting to show for end users. To hide the predicate, simply add it to the `alwaysHidePredicates` field in the `src/app/config/settings.ts` file:
+Sometimes, you might want to **hide a predicate in the entire viewer**. As an example, in MDTO, the **mdto:checksum** might not be interesting to show for end users. To hide the predicate, simply add it to the `alwaysHidePredicates` field in the `src/app/config/settings.ts` file:
 ```js
 alwaysHidePredicates: [  
   'http://www.nationaalarchief.nl/mdto#checksum',  
