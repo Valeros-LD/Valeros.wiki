@@ -1,1 +1,1 @@
-If you have any questions about the project, please reach out to [Simon Dirks](https://simondirks.com/).
+If you have any questions about the project, please reach out to [Simon Dirks](https://simondirks.com/) (mail@simondirks.com).
