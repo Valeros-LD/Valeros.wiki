@@ -43,7 +43,7 @@ export class MdtoOmvangComponent implements OnInit {
 ## Example: Conditional rendering based on SPARQL request results
 In MDTO, the **mdto:URLBestand** predicate might refer to different file types that need to be rendered differently.
 
-For an example of a **custom render component** that first executes a **SPARQL request** and then **renders data conditionally** based on the retrieved file format, see `src/app/components/node/node-render-components/predicate-render-components/mdto-url-bestand`:
+For an example of a **custom render component** that first executes a **SPARQL request** and then **renders data conditionally** based on the retrieved file format, see `src/app/components/node/node-render-components/predicate-render-components/mdto-url-bestand`.
 ```html
 <app-node-images [imageUrls]="[fileUrl]" *ngIf="fileUrl && isImage" />  
 <app-node-link [url]="fileUrl" *ngIf="!isImage" />
