@@ -27,4 +27,4 @@
 - [Basic component structure](basic-component-structure)
 - [Basic technical flow](basic-technical-flow)
 
-<br/>
+<p>&nbsp;</p>
