@@ -39,7 +39,7 @@ filtering: {
 ```
 
 ## Filter field IDs
-The `fieldIds` value is used to consider multiple predicates for a single filter. 
+The `fieldIds` value is used to consider **multiple predicates for a single filter**. 
 
 As an example: the "Type" filter might refer to both the `rdf:type` and `wd:P31` node fields.
 
