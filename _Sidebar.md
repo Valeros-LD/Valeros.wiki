@@ -2,7 +2,7 @@
 - [Basic filtering](basic-filtering)
 - [Clustering filter values](clustering-filter-values)
 - [Clustering types](clustering-types)
-- [Type-based render components](rendering-components-by-type)
+- [Rendering components by type](rendering-components-by-type)
 - Pre-defined [predicate render components](rendering-components-by-predicate)
 	- [Images](rendering-images-for-a-predicate)
 	- [Types](rendering-types-for-a-predicate)
