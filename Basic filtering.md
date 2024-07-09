@@ -5,7 +5,7 @@ Each **filter option** (e.g., "license") can filter search results based on pre-
 
 ## Adding/removing filter options
 
-> [!NOTE]  
+> [!IMPORTANT]  
 > The `values` field is retrieved automatically, and can remain empty in the settings file.
 
 Add/remove filter options in `config/settings.ts` (under `filtering/filterOptions`):
