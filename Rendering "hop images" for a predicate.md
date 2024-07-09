@@ -18,7 +18,9 @@ To render this as an image, add a **`hop-image`** entry to the `renderComponents
 },
 ```
 
-For `hop-image` components, unlike `hop-link` components, the hops are **visually not shown to the user**.
+> [!NOTE]  
+> For `hop-image` components, unlike `hop-link` components, the hops are **visually not shown to the user**.
+
 ### Showing the original link in addition to the image
 If you want **visually show the original node link** next to the image, simply add a `showOriginalLink: true` parameter to the `hopLinkSettings`.
 
