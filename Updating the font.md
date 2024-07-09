@@ -8,7 +8,7 @@ These fonts are imported using CSS **@import rules** in `src/theme.scss`:
 @import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
 ```
 
-To update fonts:
+## To update fonts
 1. Import your font (e.g., in `src/theme.scss`).
 2. Update `tailwind.config.js` accordingly:
 ```js
