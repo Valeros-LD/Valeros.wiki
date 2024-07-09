@@ -1,6 +1,6 @@
 By default, each triple's **predicate** and **object** are rendered in a **table cell** (`src/app/components/node/node-render-components/node-table-view/node-table/node-table-cell`) as **links** or **literals** (`src/app/components/node/node-link`).
 
-![[Pasted image 20240708163650.png|500]]
+![[_Files/Pasted image 20240708163650.png|500]]
 Sometimes, however, you might want to render objects differently based on the corresponding predicate.
 # Pre-defined components
 Some useful render components are included out-of-the-box.
