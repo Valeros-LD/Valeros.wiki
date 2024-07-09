@@ -3,7 +3,7 @@ By default, each triple's **predicate** and **object** are rendered in a **table
 
 Sometimes, however, you might want to render objects differently based on the corresponding predicate.
 
-## Example
+## Example: from bytes to human readable string
 As an example, for the **mdto:omvang** predicate, data is originally stored as a byte string (e.g., "5799618"), which we might want to convert into a human readable format before rendering (e.g., "5.8 MB").
 
 > [!TIP]  
@@ -40,3 +40,7 @@ export class MdtoOmvangComponent implements OnInit {
 ```
 6. Implement your custom logic in the newly created component.
 
+## Example: Conditional rendering based on file format
+In MDTO, the **mdto:URLBestand** predicate might refer to different file types that need to be rendered differently.
+
+For an example of a **custom render component** that first executes a **SPARQL request** and then **renders data conditionally** based on the retrieved file format, see `src/app/components/node/node-render-components/predicate-render-components/mdto-url-bestand`.
