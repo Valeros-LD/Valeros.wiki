@@ -1,7 +1,3 @@
-### Architecture
-- [Basic component structure](basic-component-structure)
-- [Technical flow](technical-flow)
-
 ### Updating content
 - [Editing the colofon page](editing-the-colofon-page)
 - [Editing the home page introduction](editing-the-home-page-introduction)
@@ -27,3 +23,6 @@
 	- ["Hop links"](rendering-"hop-links"-for-a-predicate)
 	- ["Hop images"](rendering-"hop-images"-for-a-predicate)
 
+### Technical architecture
+- [Basic component structure](basic-component-structure)
+- [Basic technical flow](basic-technical-flow)
