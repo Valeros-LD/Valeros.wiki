@@ -6,7 +6,7 @@
 
 ### Render components
 - [Rendering components by type](rendering-components-by-type)
-- [Custom predicate render components](rendering-custom-components-for-a-predicate)
+- [Rendering components by predicate](rendering-custom-components-for-a-predicate)
 - Pre-defined predicate render components
 	- [Images](rendering-images-for-a-predicate)
 	- [Types](rendering-types-for-a-predicate)
