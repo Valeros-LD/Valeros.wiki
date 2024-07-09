@@ -1,24 +1,24 @@
-### Architecture
+## Architecture
 - [Basic component structure](basic-component-structure)
 - [Technical flow](technical-flow)
 
-### Updating content
+## Updating content
 - [Editing the colofon page](editing-the-colofon-page)
 - [Editing the home page introduction](editing-the-home-page-introduction)
 
-### Theme configuration
+## Theme configuration
 - [Updating the font](updating-the-font)
 - [Changing colors](changing-colors)
 - [Other theme changes](other-theme-changes)
 
-### Basic viewer configuration
+## Basic viewer configuration
 - [Adding or removing endpoints](adding-or-removing-endpoints)
 - [Showing or hiding predicates](showing-or-hiding-predicates)
 - [Basic filtering](basic-filtering)
 	- [Clustering filter values](clustering-filter-values)
 - [Clustering types](clustering-types)
 
-### Render components
+## Render components
 - [Rendering components by type](rendering-components-by-type)
 - [Rendering components by predicate](rendering-custom-components-for-a-predicate)
 - Pre-defined predicate render components
