@@ -23,7 +23,7 @@ To render this as an image, add a **`hop-image`** entry to the `renderComponents
 ```
 
 ### Showing the original link in addition to the image
-If you want **visually show the original node link** next to the image, simply add a `showOriginalLink: true` parameter to the `hopLinkSettings`.
+If you want **show the original node link** next to the image, simply add a `showOriginalLink: true` parameter to the `hopLinkSettings`.
 
 'original' in this case refers to the **first node referred to from the root node** (in the example above the object of the `mdto:heeftRepresentatie` predicate).
 
