@@ -1,5 +1,5 @@
 ## Terminology
-Each **filter option** (e.g., "license") can filter node results based on pre-defined **fields** (e.g., "sdo:license"), looking at corresponding node **values** (e.g., "public domain").
+Each **filter option** (e.g., "license") can filter search results based on pre-defined **fields** (e.g., "sdo:license"), looking at corresponding node **values** (e.g., "public domain").
 
 [[_Files/Pasted image 20240708152111.png]]
 
