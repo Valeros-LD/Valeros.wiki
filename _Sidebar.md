@@ -5,7 +5,7 @@
 ### Theme configuration
 - [Updating the font](updating-the-font)
 - [Changing colors](changing-colors)
-- Other theme changes
+- [Other theme changes](other-theme-changes)
 
 ### Basic viewer configuration
 - [Adding or removing endpoints](adding-or-removing-endpoints)
