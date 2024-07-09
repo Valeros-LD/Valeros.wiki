@@ -5,7 +5,11 @@ Each **filter option** (e.g., "license") can filter node results based on pre-de
 
 ## Adding/removing filter options
 
-Add/remove filter options in `src/app/config/settings.ts` (under `filtering/filterOptions`):
+Add/remove filter options in `src/app/config/settings.ts` (under `filtering/filterOptions`).
+
+> [!NOTE]  
+> The `values` field is retrieved automatically, and can remain empty in the settings file.
+
 ```javascript
 filtering: {  
   showFilterPanel: true,  
@@ -34,9 +38,6 @@ filtering: {
   },  
 }
 ```
-
-> [!NOTE]  
-> The `values` field is retrieved automatically, and can remain empty in the settings file.
 
 ## Filter field IDs
 The `fieldIds` value is used to consider multiple predicates for a single filter. 
