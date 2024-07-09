@@ -61,7 +61,7 @@
   }
 }
 ```
-2. Based on the elastic filter options results, in the **filter service** (`services/filter.service.ts`) `updateFilterOptionValues` function the filter fields are clustered using the **cluster service** (`services/cluster.service.ts`) `clusterFilterOptionValues` function.
+2. Based on the elastic filter options results, in the **filter service** (`services/search/filter.service.ts`) `updateFilterOptionValues` function the filter fields are clustered using the **cluster service** (`services/cluster.service.ts`) `clusterFilterOptionValues` function.
 3. After clustering, the filter options are saved in the **filter service** `options` variable.
 4. In the **filter options** component (`components/filters/filter-options`), filter options are now rendered as **filter option** components (`components/filters/filter-options/filter-option`).
 [[_Files/Pasted image 20240709163401.png]]
