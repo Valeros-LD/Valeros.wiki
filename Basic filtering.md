@@ -41,7 +41,7 @@ filtering: {
 ## Filter field IDs
 The `fieldIds` value is used to consider multiple predicates for a single filter. 
 
-As an example: the "Type" filter might refer to both the 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type' and 'http://www.wikidata.org/entity/P31' node fields.
+As an example: the "Type" filter might refer to both the `rdf:type` and `wd:P31` node fields.
 
 ## Hiding filter values
 The potential values for each filter are automatically retrieved using elastic in the `updateFilterOptionValues` function in the *Filter Service* (`src/app/services/search/filter.service.ts`), which is why the `values` field in the Settings file is empty by default.
