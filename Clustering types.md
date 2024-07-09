@@ -1,4 +1,4 @@
-If you notice that multiple type IRIs refer to the same (or a similar) thing, you might want to **cluster types**.
+If you notice that **multiple type IRIs refer to the same (or a similar) thing**, you might want to **cluster types**.
 
 > [!WARNING]  
 > A clustered type refers to multiple IRIs, which means that hyperlinking functionality is automatically removed for clustered types.
