@@ -20,7 +20,7 @@ renderComponents: {
 2. Create a matching Angular component. From the CLI: `ng g c components/node/node-render-components/type-render-components/sdo-photograph`.
 3. Make sure the component inherits from `NodeRenderComponent`:
 ```javascript
-	export class SdoPhotographComponent extends NodeRenderComponent
+export class SdoPhotographComponent extends NodeRenderComponent
 ```
 4. Add the component to `src/app/components/node/node-renderer/node-renderer.component.html`:
 ```html
