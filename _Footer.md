@@ -1,1 +1,1 @@
-This project is a collaboration between [Het Utrechts Archief](https://hetutrechtsarchief.nl/), [Regionaal Archief Zuid-Holland](https://www.razu.nl/) and [Kasteel Amerongen](https://www.kasteelamerongen.nl/), developed by [Simon Dirks](https://simondirks.com/). For questions, please reach out to Simon at ([mail@simondirks.com](mailto:mail@simondirks.com)).
+If you have any questions about the project, please reach out to [Simon Dirks](https://simondirks.com/).
