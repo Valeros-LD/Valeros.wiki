@@ -15,6 +15,6 @@
 - Pre-defined predicate render components
 	- [Images](rendering-images-for-a-predicate)
 	- [Types](rendering-types-for-a-predicate)
-	- [Hop links](rendering-"hop-links"-for-a-predicate)
-	- [Hop images](rendering-"hop-images"-for-a-predicate)
+	- ["Hop links"](rendering-"hop-links"-for-a-predicate)
+	- ["Hop images"](rendering-"hop-images"-for-a-predicate)
 
