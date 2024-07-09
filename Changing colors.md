@@ -6,7 +6,7 @@ By default, it uses a tweaked version of daisyUI's **"light" theme**.
 > [!TIP]  
 > To learn more about **daisyUI's theme configuration options**, check their [themes documentation](https://daisyui.com/docs/themes/) and [theme generator](https://daisyui.com/theme-generator/).
 
-Configure used colors `tailwind.config.js`:
+Configure used colors in `tailwind.config.js`:
 ```js
 daisyui: {  
   themes: [  
