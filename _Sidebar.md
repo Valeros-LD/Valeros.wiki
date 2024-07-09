@@ -1,6 +1,6 @@
 - [Adding or removing endpoints](adding-or-removing-endpoints)
 - [Basic filtering](basic-filtering)
-- [Clustering filter values](clustering-filter-values)
+	- [Clustering filter values](clustering-filter-values)
 - [Clustering types](clustering-types)
 - [Rendering components by type](rendering-components-by-type)
 - Pre-defined [predicate render components](rendering-components-by-predicate)
