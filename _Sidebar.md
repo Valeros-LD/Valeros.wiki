@@ -1,4 +1,4 @@
-- Pre-defined predicate render components
+- Pre-defined [predicate render components](rendering-components-by-predicate)
 	- [Images](Rendering%20images)
 	- [Hop links](Rendering%20"hop%20links")
 	- [Hop images](Rendering%20"hop%20images")
