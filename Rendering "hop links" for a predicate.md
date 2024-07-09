@@ -16,7 +16,7 @@ To render the Actor's name instead of the mdto:BetrokkeneGegevens GUID, add a **
 }
 ```
 
-Note that to render nodes **more than one hop away** from the root node, you can simply add more predicates in the `preds` field in sequential order (see [Hop Image](#rendering-"hop-images"-for-a-predicate) for an example).
+Note that to render nodes **more than one hop away** from the root node, you can simply add more predicates in the `preds` field in sequential order (see [Hop Image](rendering-"hop-images"-for-a-predicate) for an example).
 ### Hiding hops
 If you want **visually hide the hop from the user**, simply add a `showHops: false` parameter to the `hopLinkSettings`:
 [[_Files/Pasted image 20240709101102.png|500]]
