@@ -2,6 +2,11 @@
 - [Editing the colofon page](editing-the-colofon-page)
 - [Editing the home page introduction](editing-the-home-page-introduction)
 
+### Theme configuration
+- [Updating the font](updating-the-font)
+- Changing colors
+- Other theme changes
+
 ### Basic configuration
 - [Adding or removing endpoints](adding-or-removing-endpoints)
 - [Showing or hiding predicates](showing-or-hiding-predicates)
