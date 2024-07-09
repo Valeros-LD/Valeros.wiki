@@ -1,5 +1,5 @@
 ### Architecture
-- Component structure
+- [Basic component structure](basic-component-structure)
 
 ### Updating content
 - [Editing the colofon page](editing-the-colofon-page)
