@@ -4,7 +4,7 @@ In a similar way to the [Hop Link](#hop-link) section above, at times **image in
 ### Example
 As an example, in [MDTO](https://www.nationaalarchief.nl/archiveren/mdto), the **mdto:heeftRepresentatie** predicate typically refers to a mdto:Object node, then to an mdto:IdentificatieGegevens, then to an mdto:IdentificatieKenmerk node, which contains the file URL in the mdto:URLBestand field.
 
-To render this as an image, add a **`hop-image`** entry to the `renderComponents/[RenderMode.ByPredicate]` field in `src/app/config/settings.ts`:
+To render this as an image, add a **`hop-image`** entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
 ```js
 'http://www.nationaalarchief.nl/mdto#heeftRepresentatie': {  
   componentId: 'hop-image',  

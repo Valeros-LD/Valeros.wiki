@@ -1,6 +1,6 @@
 In your dataset or ontology, **some predicates might be more interesting for users to see than others.**
 
-This predicate visibility can be easily configured in `src/app/config/settings.ts`, and is divided into **three main categories**:
+This predicate visibility can be easily configured in `config/settings.ts`, and is divided into **three main categories**:
 1. Always show.
 2. Show under "details" tab.
 3. Never show.
@@ -10,7 +10,7 @@ This predicate visibility can be easily configured in `src/app/config/settings.t
 > [!NOTE]  
 > Support for setting **predicate visibility for different view modes** (e.g., List or Grid mode) is built-in, but at the time of writing only the List view mode is used.
 
-In the `predicateVisibility` field of the `src/app/config/settings.ts` file, you can configure for specific predicates whether you want to always show them, show them in the "details" tab, or hide them:
+In the `predicateVisibility` field of the `config/settings.ts` file, you can configure for specific predicates whether you want to always show them, show them in the "details" tab, or hide them:
 ```js
 predicateVisibility: {  
   [ViewMode.List]: {  
@@ -43,7 +43,7 @@ predicateVisibility: {
 ```
 
 ## Hiding predicates
-Sometimes, you might want to **hide a predicate in the entire viewer**. As an example, in MDTO, the **mdto:checksum** might not be interesting to show for end users. To hide the predicate, simply add it to the `alwaysHidePredicates` field in the `src/app/config/settings.ts` file:
+Sometimes, you might want to **hide a predicate in the entire viewer**. As an example, in MDTO, the **mdto:checksum** might not be interesting to show for end users. To hide the predicate, simply add it to the `alwaysHidePredicates` field in the `config/settings.ts` file:
 ```js
 alwaysHidePredicates: [  
   'http://www.nationaalarchief.nl/mdto#checksum',  

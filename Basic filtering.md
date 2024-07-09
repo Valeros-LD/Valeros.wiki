@@ -8,7 +8,7 @@ Each **filter option** (e.g., "license") can filter node results based on pre-de
 > [!NOTE]  
 > The `values` field is retrieved automatically, and can remain empty in the settings file.
 
-Add/remove filter options in `src/app/config/settings.ts` (under `filtering/filterOptions`):
+Add/remove filter options in `config/settings.ts` (under `filtering/filterOptions`):
 ```javascript
 filtering: {  
   showFilterPanel: true,  
@@ -44,7 +44,7 @@ The `fieldIds` value is used to consider **multiple predicates for a single filt
 As an example: the "Type" filter might refer to both the rdf:type and wd:P31 node fields.
 
 ## Hiding filter values
-The potential values for each filter are automatically retrieved using elastic in the `updateFilterOptionValues` function in the *Filter Service* (`src/app/services/search/filter.service.ts`), which is why the `values` field in the Settings file is empty by default.
+The potential values for each filter are automatically retrieved using elastic in the `updateFilterOptionValues` function in the *Filter Service* (`services/search/filter.service.ts`), which is why the `values` field in the Settings file is empty by default.
 
 **If there are certain values you want to prevent from showing up**, please add the IRIs in the `hideValueIds` field.
 

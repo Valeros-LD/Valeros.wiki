@@ -23,7 +23,7 @@ To change the **appearance of specific (sub-)sections of the viewer**, you might
 
 Note that in Angular, component CSS is **encapsulated** by default, meaning styling applied to an individual component does not affect the rest of the application. 
 
-As an example, in the `src/app/components/home-intro` component, paragraph styling (defined in `home-intro-component.scss`) is only applied to that particular component.
+As an example, in the `components/home-intro` component, paragraph styling (defined in `home-intro-component.scss`) is only applied to that particular component.
 
 > [!TIP]  
 > See the **[Style scoping section](https://angular.dev/guide/components/styling#style-scoping)** of Angular's styling guide for changing default **component view encapsulation**.
