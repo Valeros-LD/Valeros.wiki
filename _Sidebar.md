@@ -1,3 +1,6 @@
+### Architecture
+- Component structure
+
 ### Updating content
 - [Editing the colofon page](editing-the-colofon-page)
 - [Editing the home page introduction](editing-the-home-page-introduction)
