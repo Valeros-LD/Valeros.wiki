@@ -1,6 +1,6 @@
 This project uses [Tailwind CSS](https://tailwindcss.com/) with [daisyUI](https://daisyui.com/) as a **component library**.
 
-By default, it uses a tweaked version of the **"light" theme**.
+By default, it uses a tweaked version of daisyUI's **"light" theme**.
 
 ## To change colors
 > [!TIP]  
