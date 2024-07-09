@@ -46,7 +46,7 @@ As an example: the "Type" filter might refer to both the `rdf:type` and `wd:P31`
 ## Hiding filter values
 The potential values for each filter are automatically retrieved using elastic in the `updateFilterOptionValues` function in the *Filter Service* (`src/app/services/search/filter.service.ts`), which is why the `values` field in the Settings file is empty by default.
 
-If there are certain values you want to prevent from showing up, please add the IRIs in the `hideValueIds` field.
+**If there are certain values you want to prevent from showing up**, please add the IRIs in the `hideValueIds` field.
 
 As an example, to hide mdto:ChecksumGegevens in the image below:
 `hideValueIds: ['http://www.nationaalarchief.nl/mdto#ChecksumGegevens']`
