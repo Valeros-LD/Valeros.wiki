@@ -1,5 +1,5 @@
 
-![[_Files/Pasted image 20240709102641.png|500]]
+[[_Files/Pasted image 20240709102641.png|500]]
 In a similar way to the [Hop Link](#hop-link) section above, at times **image information is only available one or more hops away from the root node.**
 ### Example
 As an example, in [MDTO](https://www.nationaalarchief.nl/archiveren/mdto), the **mdto:heeftRepresentatie** predicate typically refers to a mdto:Object node, then to an mdto:IdentificatieGegevens, then to an mdto:IdentificatieKenmerk node, which contains the file URL in the mdto:URLBestand field.
@@ -35,5 +35,5 @@ hopLinkSettings: {
 },
 ```
 
-![[_Files/Pasted image 20240709102602.png]]
+[[_Files/Pasted image 20240709102602.png]]
 

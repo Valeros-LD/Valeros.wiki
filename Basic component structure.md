@@ -1,4 +1,4 @@
-![[_Files/component-names.jpg]]
+[[_Files/component-names.jpg]]
 
 Angular uses a **component-based architecture**, which means that individual components can easily be adjusted.
 
@@ -6,4 +6,4 @@ If you'd like to **tweak specific components**, but are not sure where to find t
 
 As an example, in the screenshot below you will find that the name of the header component is `app-header` (`components/header`).
 
-![[_Files/Pasted image 20240709153254.png]]
+[[_Files/Pasted image 20240709153254.png]]

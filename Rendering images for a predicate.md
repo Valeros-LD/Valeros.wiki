@@ -1,4 +1,4 @@
-![[_Files/Pasted image 20240709094406.png|400]]
+[[_Files/Pasted image 20240709094406.png|400]]
 
 If you want to **render certain objects as images**, e.g., for the **foaf:depiction** predicate, you can add a `node-images` entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
 ```javascript

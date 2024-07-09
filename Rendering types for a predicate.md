@@ -1,4 +1,4 @@
-![[_Files/Pasted image 20240709095119.png|400]]
+[[_Files/Pasted image 20240709095119.png|400]]
 
 If you want to **render certain objects as types**, e.g., for the **rdf:type** predicate, you can add a `node-type` entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
 ```javascript

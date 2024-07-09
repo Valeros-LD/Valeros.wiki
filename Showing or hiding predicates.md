@@ -5,7 +5,7 @@ This predicate visibility can be easily configured in `config/settings.ts`, and 
 2. Show under "details" tab.
 3. Never show.
 ## Always show predicates, or show under "details" tab
-![[_Files/Pasted image 20240709120415.png]]
+[[_Files/Pasted image 20240709120415.png]]
 
 > [!NOTE]  
 > Support for setting **predicate visibility for different view modes** (e.g., List or Grid mode) is built-in, but at the time of writing only the List view mode is used.

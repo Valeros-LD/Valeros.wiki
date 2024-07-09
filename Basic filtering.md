@@ -1,7 +1,7 @@
 ## Terminology
 Each **filter option** (e.g., "license") can filter node results based on pre-defined **fields** (e.g., "sdo:license"), looking at corresponding node **values** (e.g., "public domain").
 
-![[_Files/Pasted image 20240708152111.png]]
+[[_Files/Pasted image 20240708152111.png]]
 
 ## Adding/removing filter options
 
@@ -51,4 +51,4 @@ The potential values for each filter are automatically retrieved using elastic i
 As an example, to hide mdto:ChecksumGegevens in the image below:
 `hideValueIds: ['http://www.nationaalarchief.nl/mdto#ChecksumGegevens']`
 
-![[_Files/Pasted image 20240708151218.png|300]]
+[[_Files/Pasted image 20240708151218.png|300]]
