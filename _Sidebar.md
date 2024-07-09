@@ -1,3 +1,4 @@
+### Basic configuration
 - [Adding or removing endpoints](adding-or-removing-endpoints)
 - [Basic filtering](basic-filtering)
 	- [Clustering filter values](clustering-filter-values)
