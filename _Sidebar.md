@@ -4,6 +4,8 @@
   * [Clustering filter values](./Clustering filter values)
   * [Clustering types](./Clustering types)
   * [Node hierarchy](./Node hierarchy)
+  * Pre defined predicate render components
+    * [Images](./Pre-defined predicate render components~Images)
   * [Rendering components by predicate](./Rendering components by predicate)
   * [Rendering components by type](./Rendering components by type)
 
