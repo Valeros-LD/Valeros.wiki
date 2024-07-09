@@ -26,3 +26,4 @@
 7. In the **search component** (`src/app/components/views/search`), search result nodes are now rendered as `node` components (`src/app/components/node`, see also [Basic component structure](basic-component-structure)).
 
 ## Filtering
+1. When searching (see the [Searching](#searching) section above), ...
