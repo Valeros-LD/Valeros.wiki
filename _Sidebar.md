@@ -7,7 +7,7 @@
 - Changing colors
 - Other theme changes
 
-### Basic configuration
+### Basic viewer configuration
 - [Adding or removing endpoints](adding-or-removing-endpoints)
 - [Showing or hiding predicates](showing-or-hiding-predicates)
 - [Basic filtering](basic-filtering)
