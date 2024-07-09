@@ -3,6 +3,7 @@
 - [Basic filtering](basic-filtering)
 	- [Clustering filter values](clustering-filter-values)
 - [Clustering types](clustering-types)
+- [Showing or hiding predicates](showing-or-hiding-predicates)
 
 ### Render components
 - [Rendering components by type](rendering-components-by-type)
