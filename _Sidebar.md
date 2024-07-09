@@ -1,2 +1,2 @@
 - Pre-defined predicate render components
-	- [Rendering images](Rendering%20images.md)
+	- [Rendering images](Rendering%20images)
