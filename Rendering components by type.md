@@ -3,6 +3,10 @@ By default, a **table view** (`src/app/components/node/node-render-components/no
 Some nodes, however, might benefit from creating a **custom render component** based on their type.
 
 ## Example
+
+> [!TIP]  
+> For a basic example of how to implement a custom render component that does a SPARQL request and renders the results as a simple list, see `src/app/components/node/node-render-components/type-render-components/hua-rubriek`.
+
 As an example, for a node with the **sdo:Photograph** type, you might want to showcase the photograph image in a way that does not fit the basic table structure. Alternatively, you might want to execute **custom SPARQL queries for some nodes based on their type**, and render the results in a certain manner.
 
 To create a custom render component based on a node's type:
@@ -27,6 +31,3 @@ export class SdoPhotographComponent extends NodeRenderComponent
 />
 ```
 5. Implement your custom logic in the newly created component.
-
-> [!TIP]  
-> For a basic example of how to implement a custom render component that does a SPARQL request and renders the results as a simple list, see `src/app/components/node/node-render-components/type-render-components/hua-rubriek`.
