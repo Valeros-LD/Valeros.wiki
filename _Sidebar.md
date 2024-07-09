@@ -5,6 +5,10 @@
 	- [Clustering filter values](clustering-filter-values)
 - [Clustering types](clustering-types)
 
+### Updating content
+- [Editing colofon page](editing-colofon-page)
+- [Editing home page introduction](editing-home-page-introduction)
+
 ### Render components
 - [Rendering components by type](rendering-components-by-type)
 - [Rendering components by predicate](rendering-custom-components-for-a-predicate)
