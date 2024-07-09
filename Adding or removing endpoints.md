@@ -1,6 +1,6 @@
 
 > [!NOTE]  
-> This prototype requires an **elastic endpoint** for initial search hits (which are then asynchronously enriched using federated SPARQL requests). Out-of-the-box support for search through alternative means (e.g., direct SPARQL requests, existing APIs, ...) is on the roadmap.
+> This prototype requires an **elastic endpoint** for initial search hits (which are then asynchronously enriched using federated SPARQL requests). Out-of-the-box support for search through alternative means (e.g., direct SPARQL requests, existing APIs, ...) is on the roadmap, but not yet implemented.
 
 Add/remove elastic and SPARQL endpoints in `src/app/config/settings.ts` (under `endpoints`):
 ```javascript
