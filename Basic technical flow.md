@@ -1,7 +1,7 @@
 ## Searching
 1. The user enters a search query in the **search input component** (`src/app/components/search-input`).
 [[_Files/Pasted image 20240709161148.png]]
-2. On `(keyup.enter)` or on `(click)` of the search button, the component's `onSearch` function is triggered, which uses the Angular `router` to navigate away from the home introduction (`/home`) to `/` with the query as a query parameter (e.g., `https://view-a-LOD.com?q=Margaretha`).
+2. On `(keyup.enter)` or on `(click)` of the search button, the component's `onSearch` function is triggered, which uses the Angular `router` to navigate away from the home introduction (`/home`) to `/` with the search query as a query parameter (e.g., `https://view-a-LOD.com?q=Margaretha`).
 3. Based on the route change, the **home intro** component (`src/app/components/home-intro`) is now hidden in the **search** component (`src/app/components/views/search`).
 [[_Files/Pasted image 20240709161315.png]]
 4. In the **search service** (`src/app/services/search/search.service.ts`), a subscription to route changes (`initSearchOnQueryChange`) triggers the `execute` function, which clears previous results and calls the **elastic service** (`src/app/services/elastic.service.ts`) `searchEntities` function.
