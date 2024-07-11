@@ -1,3 +1,6 @@
+Whereas Angular **components** (see [Basic component structure](basic-component-structure)) mostly handle presentation and user interaction logic, **services** are typically used for implementing business logic, data manipulation, and sharing data between components.
+
+Below an overview of the project's used services, which can be found in the `services` folder.
 ## API service
 Handles sending POST and GET requests.
 
@@ -30,6 +33,16 @@ Handles everything related to nodes and node data.
 As an example, `enrichWithIncomingRelations` asynchronously retrieves incoming relations not retrieved by elastic through the [SPARQL service](#SPARQL-service), while `getObjValuesByDirection` is used to explicitly render incoming or outgoing relations in the `node-direction-table` (`components/node/node-render-components/node-table-view/node-table/node-direction-table`). 
 
 ## Render component service
+(TODO)
+
+## Search services
+### Filter service
+(TODO)
+
+### Search service
+(TODO)
+
+### Search hits service
 (TODO)
 
 ## Settings service
