@@ -10,7 +10,7 @@ Handles caching of node labels. Retrieval of labels is handled through the Cache
 ## CDN service
 Currently only handles `node-link` (see [Nodes and labels](rendering-nodes-and-labels)) CDN token parameters for RAZU.
 
-**Every node link URL is processed through this service** in the `processURL` function.
+**Every node link URL is processed through this service's `processURL` function.**
 
 > [!NOTE]
 > This service mostly serves as a **starting point** to expand upon in various directions. Currently a (static) token is simply set as a query parameter, while no actual token management takes place. Because the project has no back-end, note that this token is **publicly available**, both in the project's source code as well as in the compiled javascript.
