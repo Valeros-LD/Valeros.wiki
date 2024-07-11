@@ -3,7 +3,7 @@ Nodes are typically rendered using the `node-link` component (`components/node/n
 <app-node-link [url]="id" />
 ```
 
-This is a "smart" component, in the sense that it **retrieves its own label** if no label is passed through the `label` input property. Of course, you can also set the node's label explicitly:
+This is a "smart" component, in the sense that it **retrieves its own label** if no label is passed through the `label` input property (see the [Label retrieval and caching](#label-retrieval-and-caching) section below). Of course, you can also set the node's label explicitly:
 ```html
 <app-node-link [url]="id" [label]="label" />
 ```
