@@ -26,3 +26,4 @@
 ### Technical architecture
 - [Basic component structure](basic-component-structure)
 - [Basic technical flow](basic-technical-flow)
+- [Nodes and labels](rendering-nodes-and-labels)
