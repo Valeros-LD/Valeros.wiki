@@ -27,3 +27,4 @@
 - [Nodes and labels](rendering-nodes-and-labels)
 - [Basic component structure](basic-component-structure)
 - [Basic technical flow](basic-technical-flow)
+- [Overview of "services"](overview-of-"services")
