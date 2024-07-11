@@ -8,7 +8,7 @@ This is a "smart" component, in the sense that it **retrieves its own label** if
 <app-node-link [url]="id" [label]="label" />
 ```
 
-If you want to render a node and its label, but do not want to make it clickable, use the `disabled` property:
+If you want to render a node and its label, but do not want to make it **clickable**, use the `disabled` property:
 ```html
 <app-node-link [url]="id" [disabled]="true" />
 ```
