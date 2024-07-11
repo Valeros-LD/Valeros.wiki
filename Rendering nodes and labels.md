@@ -12,15 +12,6 @@ If you want to render a node and its label, but do not want to make it **clickab
 ```html
 <app-node-link [url]="id" [disabled]="true" />
 ```
-## Label retrieval and caching
-To prevent excessive triple store label requests for each single rendered node, node label requests are **batched** and **locally cached** during the user's session.
-
-All node labels are retrieved from the `node-link` component's `cachedLabel` getter, through the **cache service** (`services/cache.service.ts`).
-
-In the cache service, an **async loop** checks every X ms (X is configurable in `config/config.ts`) if there are new labels to retrieve in the `cacheQueuedLabelsInBatch` function.
-
-All retrieved labels are stored in the service's `labels` dictionary object, and rendered by components such as `node-link`.
-
 ## Label highlighting
 [[_Files/Pasted image 20240711131817.png]]
 
@@ -34,3 +25,11 @@ You can turn off this behavior through the `node-link` component's `shouldHighli
 > [!TIP]
 > If you want to change highlighting functionality (e.g., making use of a fuzzy match) see the `node-label` component's (`components/node/node-label`) `getLabelWithHighlightsHtml` function for the implementation.
 
+## Label retrieval and caching
+To prevent excessive triple store label requests for each single rendered node, node label requests are **batched** and **locally cached** during the user's session.
+
+All node labels are retrieved from the `node-link` component's `cachedLabel` getter, through the **cache service** (`services/cache.service.ts`).
+
+In the cache service, an **async loop** checks every X ms (X is configurable in `config/config.ts`) if there are new labels to retrieve in the `cacheQueuedLabelsInBatch` function.
+
+All retrieved labels are stored in the service's `labels` dictionary object, and rendered by components such as `node-link`.
