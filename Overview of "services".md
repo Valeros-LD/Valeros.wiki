@@ -28,7 +28,7 @@ Handles everything related to elastic search, including **query generation** and
 Handles endpoint management. Though endpoints are configured in the `config/settings.ts` file (see [Adding or removing endpoints](adding-or-removing-endpoints)), this service handles logic such as **enabling or disabling certain endpoints**, or **retrieving specific endpoint data**.
 
 ## Node service
-Handles everything related to **nodes and node data**. 
+Handles everything related to **nodes** and **node data**. 
 
 As an example, `enrichWithIncomingRelations` asynchronously retrieves incoming relations not retrieved by elastic through the [SPARQL service](#SPARQL-service), while `getObjValuesByDirection` is used to explicitly render incoming or outgoing relations in the `node-direction-table` (`components/node/node-render-components/node-table-view/node-table/node-direction-table`). 
 
