@@ -1,1 +1,1 @@
-This project is actively being developed. If you have any questions, thoughts or feedback, please reach out to Simon Dirks (mail@simondirks.com).
+This project is still in the prototyping phase. If you have any questions, thoughts or feedback, please reach out to Simon Dirks (mail@simondirks.com).
