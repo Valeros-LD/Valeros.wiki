@@ -18,7 +18,7 @@
 - [Rendering components by type](rendering-components-by-type)
 - [Rendering components by predicate](rendering-custom-components-for-a-predicate)
 - Pre-defined predicate render components
-	- [Files](rendering-files-for-a-predicate)
+	- [Files](Rendering-files)
 	- [Types](rendering-types-for-a-predicate)
 	- ["Hop links"](rendering-"hop-links"-for-a-predicate)
 
