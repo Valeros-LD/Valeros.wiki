@@ -56,7 +56,7 @@ As an example, to hide mdto:ChecksumGegevens in the image below:
 Alternatively, if you know of a **limited set of filter values that you want to display** (thereby hiding all other values), please use the `showOnlyValueIds` field.
 
 As an example, to exclusively show the 'Agenda' value for the 'Classificatie' filter:
-```json
+```javascript
 classificatie: {
 	label: 'Classificatie',
 	fieldIds: ['classificatie'],
@@ -64,7 +64,7 @@ classificatie: {
 	showOnlyValueIds: ['Agenda']
 }
 ```
-[[Files/Pasted image 20250527154211.png|400]]
+[[_Files/Pasted image 20250527154211.png|400]]
 
 > [!NOTE]  
 > In the example above, you might have noticed that `fieldIds` does not refer to linked data IRIs as in other examples. This is because in this Valeros instance, a custom elastic endpoint was configured with human readable field names instead of IRIs. For Valeros, this doesn't really matter, as long as the IDs are unique.
