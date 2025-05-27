@@ -10,8 +10,9 @@ As an example, in [MDTO](https://www.nationaalarchief.nl/archiveren/mdto), the *
 
 To render this as an image, add a **`hop-image`** entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
 ```js
-'http://www.nationaalarchief.nl/mdto#heeftRepresentatie': {  
-  componentId: 'hop-image',  
+{  
+  component: HopImageComponent,
+  predicates: ['http://www.nationaalarchief.nl/mdto#heeftRepresentatie']
   hopLinkSettings: {  
     preds: [  
       'http://www.nationaalarchief.nl/mdto#identificatie',  
@@ -19,7 +20,7 @@ To render this as an image, add a **`hop-image`** entry to the `renderComponents
       'http://www.nationaalarchief.nl/mdto#URLBestand',  
     ],  
   },  
-},
+}
 ```
 
 ### Showing the original link in addition to the image
