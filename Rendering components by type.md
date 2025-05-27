@@ -7,27 +7,26 @@ Some nodes, however, might benefit from creating a **custom render component** b
 As an example, for a node with the **sdo:Photograph** type, you might want to showcase the photograph image in a way that does not fit the basic table structure. Alternatively, you might want to execute **custom SPARQL queries for some nodes based on their type**, and render the results in a certain manner.
 
 > [!TIP]  
-> For a basic example of how to implement a custom render component that does a SPARQL request and renders the results as a simple list, see `components/node/node-render-components/type-render-components/hua-rubriek`.
+> For a minimal example of how to implement a custom render component that simply shows a node's data, see `components/custom-render-components/by-type/sample-type-render-component`.
 
 To create a custom render component based on a node's type:
-1. Add an entry to the `renderComponents/[RenderMode.ByType]` field in `config/settings.ts`:
+1. Create your custom render component. From the CLI: `ng g c components/custom-render-components/by-type/sdo-photograph`.
+2. Make sure the component inherits from `TypeRenderComponent`:
+```javascript
+export class SdoPhotographComponent extends TypeRenderComponent
+```
+3. Add an entry to the `renderComponents/[RenderMode.ByType]` field in `config/settings.ts`:
 ```javascript
 renderComponents: {  
-  [RenderMode.ByType]: {  
-	'https://schema.org/Photograph': { componentId: 'sdo-photograph' }
-  }
+  [RenderMode.ByType]: [
+	{
+		component: SdoPhotographComponent,
+		predicates: ['https://schema.org/Photograph', ...],
+	},
+  ]
 }
 ```
-2. Create a matching Angular component. From the CLI: `ng g c components/node/node-render-components/type-render-components/sdo-photograph`.
-3. Make sure the component inherits from `NodeRenderComponent`:
-```javascript
-export class SdoPhotographComponent extends NodeRenderComponent
-```
-4. Add the component to `components/node/node-renderer/node-renderer.component.html`:
+4. Implement your custom logic in the newly created component. The node is automatically passed in the `data` prop, and can be used directly in your component:
 ```html
-<app-sdo-photograph  
-  [node]="node"  
-  *ngIf="renderComponentIdsToShow.includes('sdo-photograph')"  
-/>
+<pre>{{ data?.node | json }}</pre>
 ```
-5. Implement your custom logic in the newly created component.
