@@ -53,7 +53,7 @@ As an example, to hide mdto:ChecksumGegevens in the image below:
 [[_Files/Pasted image 20240708151218.png|300]]
 
 ### Showing only certain filter values
-Alternatively, if you know of a **limited set of filter values that you want to display** (thereby hiding all other values), please use the `showOnlyValueIds` field.
+Alternatively, if you know of a **limited set of filter values that you want to display ahead of time** (thereby hiding all other values), please use the `showOnlyValueIds` field.
 
 As an example, to exclusively show the 'Agenda' value for the 'Classificatie' filter:
 ```javascript
