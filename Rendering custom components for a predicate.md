@@ -15,13 +15,13 @@ export class MdtoOmvangComponent extends PredicateRenderComponent
 3. Add an entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
 ```javascript
 renderComponents: {  
-	[RenderMode.ByPredicate]: [
-		{
-			component: MdtoOmvangComponent,
-			predicates: ['https://data.razu.nl/def/mdto/omvang'],
-		},
-		...
-	]
+  [RenderMode.ByPredicate]: [
+    {
+      component: MdtoOmvangComponent,
+      predicates: ['https://data.razu.nl/def/mdto/omvang'],
+    },
+	...
+  ]
 }
 ```
 4. Implement your custom logic in the newly created component. The node's object value is automatically passed in the `data` prop, and can be used directly in your component.
