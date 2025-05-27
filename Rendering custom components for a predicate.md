@@ -20,7 +20,7 @@ renderComponents: {
       component: MdtoOmvangComponent,
       predicates: ['https://data.razu.nl/def/mdto/omvang'],
     },
-	...
+    ...
   ]
 }
 ```
