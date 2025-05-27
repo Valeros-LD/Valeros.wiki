@@ -1,18 +1,19 @@
 Sometimes, the information you want to show to the user is **not directly available on the root node, but instead one (or more) hops away.**
 
-To prevent the need for creating custom render components for all these cases, we include a "**hop link**" (`components/node/node-render-components/predicate-render-components/hop-components/hop-link`) component.
+To prevent the need for creating custom render components for all these cases, we include a "**hop link**" (`components/features/node/node-render-components/predicate-render-components/hop-components/hop-link`) component.
 ### Example
 [[_Files/Pasted image 20240709100114.png|500]]
 
 As an example, in [MDTO](https://www.nationaalarchief.nl/archiveren/mdto), the **mdto:betrokkene** predicate typically refers to a mdto:BetrokkeneGegevens node, which then refers to an mdto:Actor node that contains the actor's name.
 
-To render the Actor's name instead of the mdto:BetrokkeneGegevens GUID, add a **`hop-link`** entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
+To render the Actor's name instead of the mdto:BetrokkeneGegevens GUID, add a **`HopLinkComponent`** entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
 ```javascript
-'http://www.nationaalarchief.nl/mdto#betrokkene': {  
-  componentId: 'hop-link',  
-  hopLinkSettings: {  
-    preds: ['http://www.nationaalarchief.nl/mdto#Actor']
-  },  
+{
+    component: HopLinkComponent,
+    predicates: ['http://www.nationaalarchief.nl/mdto#betrokkene'],
+    hopLinkSettings: {
+        preds: ['http://www.nationaalarchief.nl/mdto#Actor'],
+    }
 }
 ```
 
