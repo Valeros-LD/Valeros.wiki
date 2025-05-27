@@ -6,39 +6,28 @@ Sometimes, however, you might want to render objects differently based on the co
 ## Example: from bytes to human readable string
 As an example, for the **mdto:omvang** predicate, data is originally stored as a byte string (e.g., "5799618"), which we might want to convert into a human readable format before rendering (e.g., "5.8 MB").
 
-> [!TIP]  
-> This basic example is included out-of-the-box in the project, see `components/node/node-render-components/predicate-render-components/mdto-omvang` for implementation details.
-
 To create a **custom render component for a given predicate**:
+1. Create a custom predicate render component. From the CLI: `ng g c components/custom-render-components/by-predicate/mdto-omvang`.
+2. Make sure the component inherits from `PredicateRenderComponent`:
+```javascript
+export class MdtoOmvangComponent extends PredicateRenderComponent
+```
 1. Add an entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
 ```javascript
 renderComponents: {  
-  [RenderMode.ByPredicate]: {  
-	'http://www.nationaalarchief.nl/mdto#omvang': { componentId: 'mdto-omvang' }
-  }
+	[RenderMode.ByPredicate]: [
+		{
+			component: MdtoOmvangComponent,
+			predicates: ['https://data.razu.nl/def/mdto/omvang'],
+		},
+		...
+	]
 }
 ```
-2. Create a matching Angular component. From the CLI: `ng g c components/node/node-render-components/predicate-render-components/mdto-omvang`.
-3. Add the component to `components/node/node-render-components/node-table-view/node-table/node-table-cell/node-table-cell.component.html`:
-```html
-<app-mdto-omvang  
-  *ngIf="shouldRenderComponentIds.includes('mdto-omvang')"  
-/>
-```
-4. To pass the original object value to the custom component, first create an input property in the newly created component (e.g., `components/node/node-render-components/predicate-render-components/mdto-omvang/mdto-omvang.component.ts`).
-```js
-export class MdtoOmvangComponent implements OnInit {  
-  @Input() bytesStr?: string;
-  ...
-```
-5. Next, pass the original value (available in the component as `objValue`) from the table cell to the custom component.
-```html
-<app-mdto-omvang  
-  *ngIf="shouldRenderComponentIds.includes('mdto-omvang')"  
-  [bytesStr]="objValue"  
-/>
-```
-6. Implement your custom logic in the newly created component.
+3. Implement your custom logic in the newly created component. The node's object value is automatically passed in the `data` prop, and can be used directly in your component.
+
+> [!TIP]  
+> This basic example is included in the RAZU fork, see [here](https://github.com/Regionaal-Archief-Zuid-Utrecht/Valeros-RAZU/tree/e1fffbcf4a591566ac3670a740a2eec402a7a94d/src/app/components/custom-render-components/by-predicate/ldto-omvang) for implementation details.
 
 ## Example: Conditional rendering based on SPARQL request results
 In MDTO, the **mdto:URLBestand** predicate might refer to different file types that need to be rendered differently.
