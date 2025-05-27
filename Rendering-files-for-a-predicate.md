@@ -12,10 +12,18 @@ If you want to **render certain objects as files**, e.g., for the **foaf:depicti
 ]
 ```
 
-Note that **the `FileRendererComponent` automatically determines the best way to render the file**, e.g. by using the [Mirador](https://github.com/ProjectMirador/) (IIIF) viewer for images, converting a file to a PDF (e.g. through [Gotenberg](https://github.com/gotenberg/gotenberg)) and rendering using [PDF.js](https://github.com/mozilla/pdf.js/), or simply showing it as a download button.
-
 > [!NOTE]  
 > The `FileRendererComponent` is not a 'regular' predicate render component (see [Rendering custom components for a predicate](rendering-custom-components-for-a-predicate)), but used elsewhere throughout the codebase as well. Because of this, its input properties do not match the expected default data structure, which means we need to explicitly define how to pass data to the File Renderer in the `NodeTableCellComponent`, which is where all predicate render components are rendered by default. To show that this component requires explicit manual configuration, we use the `requiresExplicitRendering` field.
+
+
+## File rendering in and outside table cells
+By default, the `FileRendererComponent` has two main modes of rendering:
+1. Rendering **inside a table cell**, where it renders a simple **download button** by default.
+	[[_Files/Pasted image 20250527164303.png]]
+2. Rendering the file in a **section next to the table**, where a **preview of the file** is shown, either by using the [Mirador](https://github.com/ProjectMirador/) IIIF viewer for images, or by first converting the file to a PDF (e.g. through [Gotenberg](https://github.com/gotenberg/gotenberg)) and then rendering it using [PDF.js](https://github.com/mozilla/pdf.js/). 
+	[[_Files/Pasted image 20250527164425.png]]
+
+Note that the component **automatically determines what file viewer to use** based on the file's file extension, as configured in `config/settings.ts`, in the `fileRenderingSettings` field. 
 
 ## Rendering files not directly available on the root node
 Sometimes, the file you want to show to the user is **not directly available on the root node, but instead one (or more) hops away.**
