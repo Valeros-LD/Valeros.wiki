@@ -32,9 +32,4 @@ renderComponents: {
 ## Example: Conditional rendering based on SPARQL request results
 In MDTO, the **mdto:URLBestand** predicate might refer to different file types that need to be rendered differently.
 
-For an example of a **custom render component** that first executes a **SPARQL request** and then **renders data conditionally** based on the retrieved file format, see `components/node/node-render-components/predicate-render-components/mdto-url-bestand`.
-
-```html
-<app-node-images [imageUrls]="[fileUrl]" *ngIf="fileUrl && isImage" />  
-<app-node-link [url]="fileUrl" *ngIf="!isImage" />
-```
+For an example of a **custom render component** that first executes a **SPARQL request** and then **renders data conditionally** based on the retrieved file format, see the RAZU fork `mdto-url-bestand` component [here](https://github.com/Regionaal-Archief-Zuid-Utrecht/Valeros-RAZU/tree/e1fffbcf4a591566ac3670a740a2eec402a7a94d/src/app/components/custom-render-components/by-predicate/ldto-url-bestand).
