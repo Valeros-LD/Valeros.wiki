@@ -30,6 +30,4 @@ To prevent excessive triple store label requests for each single rendered node, 
 
 All node labels are retrieved from the `node-link` component's `cachedLabel` getter, through the **cache service** (`services/cache.service.ts`).
 
-In the cache service, an **async loop** checks every X ms (X is configurable in `config/settings.ts`, in the `uiSettings` field) if there are new labels to retrieve in the `cacheQueuedLabelsInBatch` function.
-
-All retrieved labels are stored in the service's `labels` dictionary object, and rendered by components that need them such as `node-link`.
+In the cache service, an **async loop** checks every X ms (X is configurable in `config/settings.ts`, in the `uiSettings` field) if there are new labels to retrieve.
