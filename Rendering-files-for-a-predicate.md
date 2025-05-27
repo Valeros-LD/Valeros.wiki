@@ -21,7 +21,10 @@ By default, the `FileRendererComponent` has two main modes of rendering:
 2. Rendering the file in a **section next to the table**, where a **preview of the file** is shown, either by using the [Mirador](https://github.com/ProjectMirador/) IIIF viewer for images, or by first converting the file to a PDF (e.g. through [Gotenberg](https://github.com/gotenberg/gotenberg)) and then rendering it using [PDF.js](https://github.com/mozilla/pdf.js/). 
 	[[_Files/Pasted image 20250527164425.png]]
 
-Note that the component **automatically determines what file viewer to use** based on the file's file extension, as configured in `config/settings.ts`, in the `fileRenderingSettings` field. 
+Note that the component **automatically determines what file viewer to use** based on the file's file extension
+
+When browsing through search hits, instead of instantiating many different viewers (a big performance hit, and typically too small to be of real use anyways), we instead render **icons based on the file type**, as configured in `config/settings.ts`, in the `fileRenderingSettings` field:
+[[_Files/Pasted image 20250527165156.png]]
 
 ## Rendering files not directly available on the root node
 Sometimes, the file you want to show to the user is **not directly available on the root node, but instead one (or more) hops away.**
