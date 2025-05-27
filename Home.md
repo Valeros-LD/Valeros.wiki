@@ -12,6 +12,7 @@
 - [Showing or hiding predicates](showing-or-hiding-predicates)
 - [Basic filtering](basic-filtering)
 	- [Clustering filter values](clustering-filter-values)
+	- [Conditional filter options](conditional-filter-options)
 - [Clustering types](clustering-types)
 
 ### Render components
