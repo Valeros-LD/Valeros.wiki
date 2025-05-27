@@ -29,7 +29,9 @@ When browsing through search hits, instead of instantiating many different viewe
 [[_Files/Pasted image 20250527165156.png]]
 
 ## How to configure what is considered a file?
-What is considered a 'file' predicate is determined in `config/settings.ts`: both in the **`predicateSettings`** (defines what predicates to consider files, so the large preview section next to the table can be shown) as well as in the **`renderComponentsSettings`** (generally defines what components to use for a given predicate, in this case we use the FileRendererComponent to display the download button).
+What is considered a 'file' predicate is determined in `config/settings.ts`:
+1. In the **`predicateSettings`**, which defines what predicates to consider files, so the large preview section next to the table can be shown.
+2. In the **`renderComponentsSettings`**, which generally defines what components to render for a given predicate. In this case we use the FileRendererComponent to display the download button in the table cell.
 
 ## Rendering files not directly available on the root node
 Sometimes, the file you want to show to the user is **not directly available on the root node, but instead one (or more) hops away.**
