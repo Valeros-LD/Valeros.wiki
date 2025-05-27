@@ -12,6 +12,8 @@ If you want to **render certain objects as files**, e.g., for the **foaf:depicti
 ]
 ```
 
+Note that **the `FileRendererComponent` automatically determines the best way to render the file**, e.g. by using the [Mirador](https://github.com/ProjectMirador/) (IIIF) viewer for images, converting a file to a PDF (e.g. through [Gotenberg](https://github.com/gotenberg/gotenberg)) and rendering using [PDF.js](https://github.com/mozilla/pdf.js/), or simply showing it as a download button.
+
 > [!NOTE]  
 > The `FileRendererComponent` is not a 'regular' predicate render component (see [Rendering custom components for a predicate](rendering-custom-components-for-a-predicate)), but used elsewhere throughout the codebase as well. Because of this, its input properties do not match the expected default data structure, which means we need to explicitly define how to pass data to the File Renderer in the `NodeTableCellComponent`, which is where all predicate render components are rendered by default. To show that this component requires explicit manual configuration, we use the `requiresExplicitRendering` field.
 
