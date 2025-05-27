@@ -11,8 +11,6 @@ Each **filter option** (e.g., "license") can filter search results based on pre-
 Add/remove filter options in `config/settings.ts` (under `filtering/filterOptions`):
 ```javascript
 filtering: {  
-  showFilterPanel: true,  
-  minNumOfValuesForFilterOptionToAppear: 1,  
   filterOptions: {  
 	type: {  
 	  label: 'Soort',  
