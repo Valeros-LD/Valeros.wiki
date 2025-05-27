@@ -24,7 +24,7 @@ By default, the `FileRendererComponent` has two main modes of rendering:
 Note that the component **automatically determines what file viewer to use** based on the file's file extension
 
 When browsing through search hits, instead of instantiating many different viewers (a big performance hit, and typically too small to be of real use anyways), we instead render **icons based on the file type**, as configured in `config/settings.ts`, in the `fileRenderingSettings` field:
-[[_Files/Pasted image 20250527165156.png]]
+[[_Files/Pasted image 20250527165156.png|400]]
 
 ## Rendering files not directly available on the root node
 Sometimes, the file you want to show to the user is **not directly available on the root node, but instead one (or more) hops away.**
