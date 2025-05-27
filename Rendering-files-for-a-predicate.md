@@ -23,12 +23,13 @@ By default, the `FileRendererComponent` has two main modes of rendering:
 
 Note that the component **automatically determines what file viewer to use** based on the file's file extension.
 
-## How to configure what is considered a file?
-What is considered a 'file' predicate is determined in `config/settings.ts`: both in the **`predicateSettings`** (defines what predicates to consider files, so the large preview section next to the table can be shown) as well as in the **`renderComponentsSettings`** (generally defines what components to use for a given predicate, in this case we use the FileRendererComponent to display the download button).
-
+## Showing icons instead of file viewers
 When browsing through search hits, instead of instantiating many different viewers (a big performance hit, and typically too small to be of real use anyways), we instead render **icons based on the file type**, as configured in `config/settings.ts`, in the `fileRenderingSettings` field:
 
 [[_Files/Pasted image 20250527165156.png]]
+
+## How to configure what is considered a file?
+What is considered a 'file' predicate is determined in `config/settings.ts`: both in the **`predicateSettings`** (defines what predicates to consider files, so the large preview section next to the table can be shown) as well as in the **`renderComponentsSettings`** (generally defines what components to use for a given predicate, in this case we use the FileRendererComponent to display the download button).
 
 ## Rendering files not directly available on the root node
 Sometimes, the file you want to show to the user is **not directly available on the root node, but instead one (or more) hops away.**
