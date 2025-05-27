@@ -26,7 +26,7 @@ renderComponents: {
   ]
 }
 ```
-4. Implement your custom logic in the newly created component. The node is automatically passed in the `data` prop, and can be used directly in your component:
+4. Implement your custom logic in the newly created component. The node data is automatically passed in the `data` prop, and can be used directly in your component:
 ```html
 <pre>{{ data?.node | json }}</pre>
 ```
