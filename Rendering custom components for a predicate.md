@@ -12,7 +12,7 @@ To create a **custom render component for a given predicate**:
 ```javascript
 export class MdtoOmvangComponent extends PredicateRenderComponent
 ```
-1. Add an entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
+3. Add an entry to the `renderComponents/[RenderMode.ByPredicate]` field in `config/settings.ts`:
 ```javascript
 renderComponents: {  
 	[RenderMode.ByPredicate]: [
@@ -24,7 +24,7 @@ renderComponents: {
 	]
 }
 ```
-3. Implement your custom logic in the newly created component. The node's object value is automatically passed in the `data` prop, and can be used directly in your component.
+4. Implement your custom logic in the newly created component. The node's object value is automatically passed in the `data` prop, and can be used directly in your component.
 
 > [!TIP]  
 > This basic example is included in the RAZU fork, see [here](https://github.com/Regionaal-Archief-Zuid-Utrecht/Valeros-RAZU/tree/e1fffbcf4a591566ac3670a740a2eec402a7a94d/src/app/components/custom-render-components/by-predicate/ldto-omvang) for implementation details.
