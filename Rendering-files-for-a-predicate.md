@@ -29,7 +29,7 @@ When browsing through search hits, instead of instantiating many different viewe
 [[_Files/Pasted image 20250527165156.png]]
 
 ## How to configure what is considered a file?
-What is considered a 'file' predicate is determined in `config/settings.ts`:
+What is considered a 'file' predicate is configured in `config/settings.ts`:
 1. In the **`predicateSettings`**, which defines what predicates to consider files, so the large preview section next to the table can be shown.
 2. In the **`renderComponentsSettings`**, which generally defines what components to render for a given predicate. In this case we use the FileRendererComponent to display the download button in the table cell.
 
