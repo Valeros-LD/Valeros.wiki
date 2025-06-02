@@ -24,7 +24,7 @@ export const developmentTheme: ThemeSettings = {
 As you can see, themes can be tweaked for four different environments: development, test, acceptance, and production. The theme is dynamically set in `tailwind.config.js`, through a helper function in `tailwind-theme-export.js`.
 
 ## Configuring a single theme
-To simplify things, you can also simply override the theme directly in `tailwind.config.js`:
+If you just want to configure a single theme, regardless of the environment in which Valeros is deployed, you can simply override the theme directly in `tailwind.config.js`:
 ```js
 themes: [
       {
